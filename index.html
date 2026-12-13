@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alder &amp; Bean Coffee Roasters</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Spline+Sans+Mono:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<header>
+    <a href="/" class="logo">Alder &amp; Bean</a>
+
+    <button type="button" class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+        <img src="icons/menu.svg" class="icon-open" alt="">
+        <img src="icons/x.svg" class="icon-close" alt="">
+    </button>
+
+    <nav id="site-nav">
+        <ul class="nav-links">
+            <li><a href="#">Coffee</a></li>
+            <li><a href="#">Stories</a></li>
+            <li><a href="#">Subscriptions</a></li>
+            <li><a href="#">Visit</a></li>
+        </ul>
+    </nav>
+
+    <form action="https://httpbin.org/get" method="get" role="search" class="search">
+        <label for="searchBar"><img src="icons/Container.svg" alt="search"></label>
+        <input type="search" name="searchBar" id="searchBar" placeholder="Search menu..." autocomplete="off" required>
+        <button type="submit" aria-label="Search"><span class="hide-tablet">Search</span><span class="only-tablet">Go</span></button>
+    </form>
+</header>
+<main>
+    <section class="main-one">
+        <div class="main-one-text">
+            <h1 class="main-one-header">Where every cup tells a story</h1>
+            <p>
+                <span class="hide-phone">Step inside and savor more than just coffee.</span>
+                <span class="only-desktop">At Alder &amp; Bean, every</span><span class="below-desktop">Every</span> cup is roasted in small batches,
+                pulled to order, and served warm to slow your morning down.
+            </p>
+            <div class="hero-actions">
+                <a href="#" class="btn">Explore Menu</a>
+                <a href="#" class="link-arrow">Start Subscription <span aria-hidden="true">→</span></a>
+            </div>
+        </div>
+
+        <img src="img/Freshly pulled espresso splashing from a white ceramic cup surrounded by roasted coffee beans.png" alt="Freshly pulled espresso splashing from a white ceramic cup surrounded by roasted coffee beans" class="main-one-image">
+    </section>
+    <section class="main-two">
+        <div class="main-two-head">
+        <div class="main-two-text">
+            <h2 class="main-two-header">our coffee</h2>
+            <p>
+                <span class="hide-phone">Dialed in each morning on our La Marzocco bar. Single-origin espresso, silky microfoam, and slow-brewed filter pours.</span>
+                <span class="only-phone">Single-origin espresso and slow-brewed filter pours dialed in each morning.</span>
+            </p>
+        </div>
+        <div class="main-two-arrows">
+            <img src="icons/Button - Previous coffee drinks.svg">
+            <img src="icons/Button - Next coffee drinks.svg">
+        </div>
+        </div>
+        <div class="main-two-grid">
+        <article class="main-two-card">
+            <div class="main-two-tile">
+                <img src="img/Double shot of espresso with rich golden crema.png" alt="Double shot of espresso with rich golden crema" class="main-two-image">
+            </div>
+            <div class="main-two-info">
+                <h3>Espresso</h3>
+                <span class="price">$4.50</span>
+            </div>
+        </article>
+
+        <article class="main-two-card">
+            <div class="main-two-tile">
+                <img src="img/Velvety cappuccino with latte art and cocoa dusting.png" alt="Velvety cappuccino with latte art and cocoa dusting" class="main-two-image">
+            </div>
+            <div class="main-two-info">
+                <h3>Cappuccino</h3>
+                <span class="price">$5.50</span>
+            </div>
+        </article>
+
+        <article class="main-two-card">
+            <div class="main-two-tile">
+                <img src="img/Background.png" alt="Rich, dark black coffee in a black cup" class="main-two-image">
+            </div>
+            <div class="main-two-info">
+                <h3>Black Coffee</h3>
+                <span class="price">$4.00</span>
+            </div>
+        </article>
+
+        <article class="main-two-card">
+            <div class="main-two-tile">
+                <img src="img/Artisan cafe latte with heart microfoam art.png" alt="Artisan cafe latte with heart microfoam art" class="main-two-image">
+            </div>
+            <div class="main-two-info">
+                <h3>Caf&eacute; Latte</h3>
+                <span class="price">$6.00</span>
+            </div>
+        </article>
+        </div>
+    </section>
+    <!-- ---------MAIN THREE-------- -->
+    <section class="main-three">
+        <div class="main-three-head">
+            <h2 class="main-three-header">our story &amp; guests</h2>
+        <div class="main-three-text">
+            <p>
+                Founded on Alder Street in 2018, we partner directly with family
+                farms in Ethiopia and Colombia, roasting every Tuesday<span class="only-desktop"> so each cup connects craft, comfort, and neighbourhood ritual</span>.
+            </p>
+        </div>
+        <div class="main-three-arrows">
+            <img src="icons/Button - Previous guest review.svg">
+            <img src="icons/Button - Next guest review.svg">
+        </div>
+        </div>
+
+            <div class="main-three-body">
+        <article class="main-three-card">
+            <img src="img/Portrait of regular guest James R.jpg" alt="James R." class="main-three-avatar">
+            <div class="main-three-quote">
+                <blockquote>"A hidden gem. I stop by every morning — their single-origin cold brew is unbeatable, and the cardamom buns are still warm from the oven."</blockquote>
+                <h3>James R.</h3>
+                <span>Morning Regular · Portland</span>
+            </div>
+        </article>
+
+        <div class="main-three-photos">
+            <img src="img/Overhead view of specialty coffee cups and fresh pastries on a wooden cafe table.jpg" alt="Overhead view of specialty coffee cups and fresh pastries on a wooden cafe table" class="photo-large">
+            <img src="img/Artisan cafe latte with heart microfoam art.png" alt="Artisan cafe latte with heart microfoam art" class="photo-small">
+        </div>
+        </div>
+    </section>
+
+    <!-- inside <main>, after the story section -->
+<section class="main-four">
+    <div class="main-four-photo">
+        <img src="img/Alder and Bean whole bean coffee bag beside freshly roasted beans and a brass scoop.png" alt="Bag of coffee beans with a scoop of beans on a table">
+    </div>
+
+    <div class="main-four-content">
+        <div class="main-four-head">
+            <div>
+                <h2 class="main-four-header">Fresh roasts <br>at your door</h2>
+                <p>Roasted every Tuesday and shipped within 24 hours. <span class="only-desktop">Pause, swap origins, or skip a delivery anytime.</span><span class="only-tablet">Pause or swap origins anytime.</span><span class="only-phone">Pause or skip anytime.</span></p>
+            </div>
+            <div class="toggle">
+                <button type="button" class="toggle-btn toggle-btn--active">Bi-weekly</button>
+                <button type="button" class="toggle-btn">Monthly</button>
+            </div>
+        </div>
+
+        <div class="plans">
+            <article class="plan">
+                <h3>House Espresso <span class="hide-phone">Plan</span></h3>
+                <span class="plan-meta">Delivered every 2 weeks · 340g bag</span>
+                <span class="plan-price">$18.00 / bag</span>
+                <p>Dark cocoa, toasted hazelnut, and caramelized cane sugar notes.</p>
+                <a href="#" class="btn btn--dark">Start espresso plan</a>
+            </article>
+
+            <article class="plan">
+                <h3>Single Origin <span class="hide-phone">Explorer</span></h3>
+                <span class="plan-meta">Delivered every 2 weeks · 340g bag</span>
+                <span class="plan-price">$21.00 / bag</span>
+                <p>Rotating seasonal micro-lots from Ethiopia, Colombia, and Guatemala.</p>
+                <a href="#" class="btn btn--outline-dark">Start origin plan</a>
+            </article>
+        </div>
+    </div>
+</section>
+</main>
+
+<footer class="footer">
+    <div class="footer-top">
+        <div>
+            <h2 class="footer-title">Visit the bar or inquire</h2>
+            <p>418 NW Alder St, Portland, OR · <span class="only-desktop">Questions about wholesale, private tastings, or morning catering? Leave your email and we will reply today.</span><span class="only-tablet">Leave your email for wholesale, private tastings, or morning catering.</span><span class="only-phone">Leave your email for tastings, catering, or wholesale.</span></p>
+        </div>
+
+        <form action="https://httpbin.org/get" method="get" class="inquiry">
+            <label for="email">Your email</label>
+            <div class="inquiry-row">
+                <input type="email" id="email" name="email" placeholder="clara@example.com" required>
+                <button type="submit">Send inquiry</button>
+            </div>
+        </form>
+    </div>
+
+    <div class="footer-columns">
+        <div>
+            <h3>Opening hours</h3>
+            <div class="hours">
+                <span class="day"><span class="only-desktop">Monday – Friday</span><span class="below-desktop">Mon – Fri</span></span>
+                <span class="time">07:00 AM – 06:00 PM</span>
+                <span class="day">Saturday</span>
+                <span class="time">08:00 AM – 07:00 PM</span>
+                <span class="day">Sunday</span>
+                <span class="time">08:00 AM – 05:00 PM</span>
+            </div>
+        </div>
+
+        <div class="foot-links">
+            <h3>Coffee</h3>
+            <ul>
+                <li><a href="#">Espresso Bar</a></li>
+                <li><a href="#">Pour Over</a></li>
+                <li><a href="#">Roast Subscriptions</a></li>
+                <li><a href="#">Pastries &amp; Buns</a></li>
+            </ul>
+        </div>
+
+        <div class="foot-links">
+            <h3>About us</h3>
+            <ul>
+                <li><a href="#">Our Story</a></li>
+                <li><a href="#">Direct Trade Farms</a></li>
+                <li><a href="#">Guest Reviews</a></li>
+                <li><a href="#">Wholesale Partners</a></li>
+            </ul>
+        </div>
+
+        <div class="foot-visit">
+            <h3>Visit<span class="only-tablet"> &amp; Links</span></h3>
+            <ul>
+                <li>418 NW Alder St, Portland</li>
+                <li class="phone">(503) 555-0148</li>
+                <li><a href="mailto:hello@alderandbean.com">hello@alderandbean.com</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <span>© 2026 Alder &amp; Bean<span class="only-desktop"> Coffee Roasters. All rights reserved.</span><span class="only-phone"> · (503) 555-0148</span></span>
+        <span>Roasted weekly in Portland, Oregon.</span>
+    </div>
+</footer>
+<script src="js/menu.js"></script>
+</body>
+</html>
